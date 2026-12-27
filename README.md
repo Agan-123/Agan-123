@@ -21,6 +21,17 @@ I have worked with industrial robots and PLCs, and I now focus on software for a
 
 [**Read the paper**](https://agan-123.github.io/cavn-ros2-gazebo/CAVN_Research_Paper.pdf) · [**Code and run logs**](https://github.com/Agan-123/cavn-ros2-gazebo)
 
+## Also building: a delivery robot that watches out for people
+
+[![A small blue robot in its simulated workplace, with shelves and an office](https://raw.githubusercontent.com/Agan-123/amr-delivery-robot/main/docs/simulation.png)](https://github.com/Agan-123/amr-delivery-robot)
+
+**AMR delivery robot** · ROS 2 Jazzy, Nav2, Gazebo, YOLO, ESP32
+
+- **In simulation:** it drives delivery rounds by itself, and slows down or stops when its camera sees a person.
+- **Next:** a low-cost real robot. The ESP32 firmware and wiring are ready, and tested so far only against a pretend robot.
+
+[**Code and guide**](https://github.com/Agan-123/amr-delivery-robot)
+
 ## Industrial work
 
 | Project | Where |
@@ -33,7 +44,7 @@ More on my [portfolio](https://agan-123.github.io).
 
 ## Tools
 
-**Robotics:** ROS 2, Gazebo, KUKA KRL, Ubuntu<br>
+**Robotics:** ROS 2, Nav2, Gazebo, KUKA KRL, Ubuntu<br>
 **Automation:** Schneider TM200 and TM221 PLCs, ladder logic, HMI, VFDs<br>
 **Software and ML:** Python, OpenCV, NumPy, scikit-learn
 
