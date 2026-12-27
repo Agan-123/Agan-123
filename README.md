@@ -2,25 +2,40 @@
 
 **Automation & Robotics Engineer** · B.Tech, GGSIPU Delhi (2025) · Delhi NCR, India
 
-I have worked with industrial robots and PLCs, and I now focus on robotics software: ROS 2, Gazebo and machine learning.
+I have worked with industrial robots and PLCs, and I now focus on software for autonomous mobile robots (AMRs): ROS 2, Gazebo and machine learning.
 
 - **Now:** a research paper on camera-based navigation for a mobile robot
 - **Before:** KUKA spot-welding robots as an intern at TATA Motors, a PLC and HMI project at Coronet Engineers, and electrical design at Marcos Engineers
 - **Open to:** roles in robotics, automation and AI/ML
 
-## Projects
+## Featured research: a robot that slows down when it can't trust its camera
 
-| Project | What it is |
+[![The corridor in Gazebo, the robot's camera view in each zone, and the path it drove](https://raw.githubusercontent.com/Agan-123/cavn-ros2-gazebo/main/paper_outputs/fig_world.png)](https://github.com/Agan-123/cavn-ros2-gazebo)
+
+**CAVN: Confidence-Aware Vision-Guided Navigation** · ROS 2 Jazzy, Gazebo Harmonic, TurtleBot3
+
+- **Idea:** the robot scores its own camera view ten times a second, and sets its speed limit from that score and the free distance its lidar sees.
+- **Built:** a speed governor, an A* path planner, a DWA local planner and a learned hazard model, running in a corridor with lit, dark and plain-walled zones and a moving obstacle.
+- **Tested:** 50 simulated runs, 40 of them comparing four versions of the controller.
+- **Found:** slowing down did not reduce contacts. For the three hand-designed controllers, every first contact came from outside the camera's view, so the paper calls for sensing to the sides and predicting how obstacles move.
+
+[**Read the paper**](https://agan-123.github.io/cavn-ros2-gazebo/CAVN_Research_Paper.pdf) · [**Code and run logs**](https://github.com/Agan-123/cavn-ros2-gazebo)
+
+## Industrial work
+
+| Project | Where |
 |---|---|
-| [**CAVN: confidence-aware navigation**](https://github.com/Agan-123/Agan-123.github.io/tree/main/cavn-ros2-gazebo) | A simulated TurtleBot3 that sets its speed by how far it can trust its camera. Built with ROS 2 Jazzy and Gazebo, with the code, the logs of all 50 reported runs and the [paper](https://agan-123.github.io/cavn-ros2-gazebo/CAVN_Research_Paper.pdf). |
-| [**ml-from-scratch**](https://github.com/Agan-123/ml-from-scratch) | My machine learning study log: algorithms in plain NumPy, from linear regression to a transformer block, most of them tested against scikit-learn. Built with an AI pair programmer (Claude), which writes much of the code. |
-| [**Portfolio**](https://agan-123.github.io) | My projects, experience and skills in one place. |
+| PLC and HMI automation for Delhi Jal Board | Coronet Engineers, 2025 |
+| Robotic spot welding on the Body-in-White line (KUKA) | TATA Motors internship, 2025 |
+| KUKA pick-and-place robot cell | AKGEC KUKA Training Centre, 2025 |
+
+More on my [portfolio](https://agan-123.github.io).
 
 ## Tools
 
 **Robotics:** ROS 2, Gazebo, KUKA KRL, Ubuntu<br>
-**Automation:** Schneider TM200 and TM221 PLCs, HMI<br>
-**Software and ML:** Python, NumPy, scikit-learn, OpenCV
+**Automation:** Schneider TM200 and TM221 PLCs, ladder logic, HMI, VFDs<br>
+**Software and ML:** Python, OpenCV, NumPy, scikit-learn
 
 ## Contact
 
